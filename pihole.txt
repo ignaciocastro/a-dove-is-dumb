@@ -5,7 +5,7 @@
 # Pop up window? Report at:
 # https://github.com/ignaciocastro/a-dove-is-dumb/issues
 # Or follow updates at https://a.dove.isdumb.one/telegram
-# Last update: 2026-12-25 00:11 UTC
+# Last update: 2026-12-26 01:10 UTC
 adobe.io
 cc-api-data.adobe.io
 crs.cr.adobe.com
@@ -7630,3 +7630,4 @@ l9eyg9e67un.u0op6.adobestats.io
 kq46ad8gt1s.u0op6.adobestats.io
 rg605tqfcvx.u0op6.adobestats.io
 up8v4sdkdv.u0op6.adobestats.io
+dgl7czmou.i26lu.adobestats.io
